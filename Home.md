@@ -6,7 +6,7 @@
 
 This is my developer setup. Please note it is _MacOS_ and _JavaScript_ stack oriented.
 
-My _ZSH_ configuration is detailed [here](Zsh.md).
+My _ZSH_ configuration is detailed [here](Zsh).
 
 ### Environment
 
@@ -14,8 +14,8 @@ This is a list of applications that make a developer's life easier:
 
 - [_iTerm2_](https://iterm2.com): _MacOS_ terminal emulator;
 - [_Homebrew_](https://brew.sh): _MacOS_ package manager;
-- [_Visual Studio Code_](https://code.visualstudio.com) ([See page](Visual-Studio-Code.md)): Text editor;
-- [_Google Chrome_](https://www.google.com/chrome/) ([See page](Google-Chrome.md)): Web browser;
+- [_Visual Studio Code_](https://code.visualstudio.com) ([See page](Visual-Studio-Code)): Text editor;
+- [_Google Chrome_](https://www.google.com/chrome/) ([See page](Google-Chrome)): Web browser;
 - [_Insomnia_](https://insomnia.rest): API tester.
 
 ### Developer stack
