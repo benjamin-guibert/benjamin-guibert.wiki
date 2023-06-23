@@ -87,7 +87,6 @@ Below are the lists of shortcuts I use the most.
 | Shortcut        | Action            |
 | --------------- | ----------------- |
 | `⌃ ⌥ T`         | Run all tests     |
-| `⌃ ⌥ S`         | Run test          |
 | `⌃ ⌥ D`         | Debug tests       |
 | `F9`            | Toggle breakpoint |
 | `F5`            | Start/Continue    |
